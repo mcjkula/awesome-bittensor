@@ -127,6 +127,7 @@ TBD
 - [Taostats](https://taostats.io/) - Block explorer for the Bittensor network
 - [Bittensor Insights](https://www.bittensor-insights.com/) - Posts and Insights around the Bittensor Network
 - [Taohub.ai](https://taohub.ai/) - Explorer and analytics platform for the Bittensor Network
+- [bittensor-delta-neutral-hedge](https://github.com/pjrpjr/bittensor-delta-neutral-hedge) - Zero-dependency Python toolkit for 1:1 Hyperliquid TAO-PERP delta-neutral emission hedging and Finney RPC monitoring
 
 [🔼 Back to Top](#table-of-contents)
 
