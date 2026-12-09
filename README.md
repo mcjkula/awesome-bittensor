@@ -54,6 +54,7 @@ Contributions are always welcome! Please read the [contribution guidelines](CONT
 - [Polkadot.JS Wallet](https://polkadot.js.org/apps/#/accounts) - Wallet for managing Polkadot and substrate-related accounts (e.g. Bittensor)
 - [Subwallet](https://www.subwallet.app/) - Another wallet for substrate-related accounts (e.g. Bittensor) with support on Android/IOS, Web-Extension, Desktop
 - [Nova Wallet](https://novawallet.io/) - Mobile Wallet for Android/IOS for managing substrate-related accounts (e.g. Bittensor)
+- [Taostats Wallet](https://taostats.io/app) - Bittensor wallet for Android/IOS and Chrome with staking, subnet token swaps and Ledger support
 
 [🔼 Back to Top](#table-of-contents)
 
